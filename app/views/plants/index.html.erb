@@ -1,0 +1,13 @@
+<h1>Meine Pflanzen 🌱</h1>
+
+<% @plants.each do |plant| %>
+  <div>
+    <h2><%= plant.name %></h2>
+    <p>Sorte: <%= plant.strain %></p>
+    <p>Gepflanzt am <%= plant.planted_on.strftime("%d.%m.%Y") %>, also <%= plant.age_in_days %> Tage alt</p>
+    <p>Phase: <%= plant.stage %></p>
+    <% if plant.flowering_days %>
+      <p>Blüht seit <%= plant.flowering_days %> Tagen</p>
+    <% end %>
+  </div>
+<% end %>
