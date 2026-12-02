@@ -1,0 +1,35 @@
+<h1>Eine neue Pflanze 🪴</h1>
+
+<%= form_with model: @plant do |f| %>
+  <% if @plant.errors.any? %>
+    <ul>
+      <% @plant.errors.full_messages.each do |message| %>
+        <li><%= message %></li>
+      <% end %>
+    </ul>
+  <% end %>
+
+  <p>
+    <%= f.label :name, "Name" %><br>
+    <%= f.text_field :name %>
+  </p>
+
+  <p>
+    <%= f.label :strain, "Sorte" %><br>
+    <%= f.text_field :strain %>
+  </p>
+
+  <p>
+    <%= f.label :planted_on, "Gepflanzt am" %><br>
+    <%= f.date_field :planted_on %>
+  </p>
+
+  <p>
+    <%= f.label :flowering_started_on, "Blüte seit (optional)" %><br>
+    <%= f.date_field :flowering_started_on %>
+  </p>
+
+  <%= f.submit "Speichern" %>
+<% end %>
+
+<%= link_to "Zurück", plants_path %>
