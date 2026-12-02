@@ -10,28 +10,16 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_12_02_125349) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_02_131040) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
-  create_table "strains", force: :cascade do |t|
+  create_table "plants", force: :cascade do |t|
     t.string "name"
-    t.string "breeder"
-    t.string "genetics"
-    t.string "seed_type"
-    t.integer "sativa_percentage"
-    t.decimal "thc_percentage"
-    t.decimal "cbd_percentage"
-    t.string "taste"
-    t.string "effect"
-    t.string "aroma"
-    t.string "height_indoor"
-    t.string "yield_indoor"
-    t.string "height_outdoor"
-    t.string "yield_outdoor"
-    t.integer "flowering_days_min"
-    t.integer "flowering_days_max"
-    t.string "harvest_outdoor"
+    t.string "strain"
+    t.date "planted_on"
+    t.date "flowering_started_on"
+    t.date "harvested_on"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
   end

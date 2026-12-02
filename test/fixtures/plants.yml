@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: MyString
+  strain: MyString
+  planted_on: 2026-12-02
+  flowering_started_on: 2026-12-02
+  harvested_on: 2026-12-02
+
+two:
+  name: MyString
+  strain: MyString
+  planted_on: 2026-12-02
+  flowering_started_on: 2026-12-02
+  harvested_on: 2026-12-02
