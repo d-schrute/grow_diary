@@ -1,0 +1,39 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: MyString
+  breeder: MyString
+  genetics: MyString
+  seed_type: MyString
+  sativa_percentage: 1
+  thc_percentage: 9.99
+  cbd_percentage: 9.99
+  taste: MyString
+  effect: MyString
+  aroma: MyString
+  height_indoor: MyString
+  yield_indoor: MyString
+  height_outdoor: MyString
+  yield_outdoor: MyString
+  flowering_days_min: 1
+  flowering_days_max: 1
+  harvest_outdoor: MyString
+
+two:
+  name: MyString
+  breeder: MyString
+  genetics: MyString
+  seed_type: MyString
+  sativa_percentage: 1
+  thc_percentage: 9.99
+  cbd_percentage: 9.99
+  taste: MyString
+  effect: MyString
+  aroma: MyString
+  height_indoor: MyString
+  yield_indoor: MyString
+  height_outdoor: MyString
+  yield_outdoor: MyString
+  flowering_days_min: 1
+  flowering_days_max: 1
+  harvest_outdoor: MyString
