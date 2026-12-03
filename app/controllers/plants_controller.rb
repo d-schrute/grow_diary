@@ -20,6 +20,6 @@ class PlantsController < ApplicationController
   private
 
   def plant_params
-    params.require(:plant).permit(:name, :strain, :planted_on, :flowering_started_on, :harvestes_on)
+    params.require(:plant).permit(:name, :strain, :planted_on, :flowering_started_on, :harvested_on)
   end
 end
