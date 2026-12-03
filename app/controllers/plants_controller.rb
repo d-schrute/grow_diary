@@ -3,6 +3,10 @@ class PlantsController < ApplicationController
     @plants = Plant.all
   end
 
+  def show
+    @plant = Plant.find(params[:id])
+  end
+
   def new
     @plant = Plant.new
   end
@@ -19,7 +23,7 @@ class PlantsController < ApplicationController
 
   private
 
-  def plant_params
-    params.require(:plant).permit(:name, :strain, :planted_on, :flowering_started_on, :harvested_on)
-  end
+    def plant_params
+      params.require(:plant).permit(:name, :strain, :planted_on, :flowering_started_on, :harvested_on)
+    end
 end

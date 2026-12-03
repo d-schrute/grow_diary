@@ -1,0 +1,15 @@
+<h1><%= @plant.name %></h1>
+
+<p>Sorte: <%= @plant.strain %></p>
+<p>Gepflanzt am <%= @plant.planted_on.strftime("%d.%m.%Y") %> (<%= @plant.age_in_days %> Tage)</p>
+<p>Phase: <%= @plant.stage %></p>
+
+<% if @plant.flowering_days %>
+  <p>Blüht seit <%= @plant.flowering_days %> Tagen</p>
+<% end %>
+
+<% if @plant.harvested_on %>
+  <p>Geerntet am <%= @plant.harvested_on.strftime("%d.%m.%Y") %></p>
+<% end %>
+
+<%= link_to "Zurück zur Liste", plants_path %>

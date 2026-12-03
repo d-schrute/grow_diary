@@ -1,8 +1,7 @@
 <h1>Meine Pflanzen 🌱</h1>
-
 <% @plants.each do |plant| %>
   <div>
-    <h2><%= plant.name %></h2>
+    <h2><%= link_to plant.name, plant_path(plant) %></h2>
     <p>Sorte: <%= plant.strain %></p>
     <p>Gepflanzt am <%= plant.planted_on.strftime("%d.%m.%Y") %>, also <%= plant.age_in_days %> Tage alt</p>
     <p>Phase: <%= plant.stage %></p>
@@ -11,5 +10,4 @@
     <% end %>
   </div>
 <% end %>
-
 <%= link_to "Neue Pflanze anlegen", new_plant_path %>
